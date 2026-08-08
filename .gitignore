@@ -1,0 +1,19 @@
+# Python environments and caches
+.venv/
+**/.venv/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+**/.pytest_cache/
+
+# Runtime and temporary output
+*.log
+*.out
+*.err
+.pytest-tmp-*/
+.pytest_tmp/
+
+# IDE metadata
+.idea/
+.vscode/

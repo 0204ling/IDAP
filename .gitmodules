@@ -1,0 +1,12 @@
+[submodule "MDD"]
+	path = MDD
+	url = https://github.com/zhouzhouzi-ew/MDD.git
+	branch = main
+[submodule "Quality_Control_Province_Wide"]
+	path = Quality_Control_Province_Wide
+	url = https://github.com/0204ling/Quality_Control_Base.git
+	branch = codex/province-wide_QC
+[submodule "Quality_Control_Hospital_Comparison"]
+	path = Quality_Control_Hospital_Comparison
+	url = https://github.com/0204ling/Quality_Control_Base.git
+	branch = feature/provincial-hospital-comparison
