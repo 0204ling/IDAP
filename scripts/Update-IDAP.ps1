@@ -18,7 +18,7 @@ if ((Test-Path -LiteralPath $gitUnixBin) -and ($env:Path -notlike "*$gitUnixBin*
 function Invoke-GitCommand {
     param([string[]]$Arguments)
 
-    & git @Arguments
+    & git -c "safe.directory=$projectRoot" @Arguments
     if ($LASTEXITCODE -ne 0) {
         throw "Git command failed: git $($Arguments -join ' ')"
     }

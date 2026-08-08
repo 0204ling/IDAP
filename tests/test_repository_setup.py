@@ -27,6 +27,7 @@ class RepositorySetupTests(unittest.TestCase):
 
         self.assertIn('@("submodule", "update", "--init", "--remote", "--recursive")', script)
         self.assertIn("usr\\bin", script)
+        self.assertIn("safe.directory=$projectRoot", script)
         for port in ("8501", "8502", "8503", "8504"):
             self.assertIn(port, script)
 
